@@ -1,4 +1,5 @@
 ```
+Port 0
 <Global>
     DenyFilter \*.*/,"%"
     ListOptions "-l"
