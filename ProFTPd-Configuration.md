@@ -1,3 +1,4 @@
+`
 <Global>
     DenyFilter \*.*/,"%"
     ListOptions "-l"
@@ -117,4 +118,4 @@
     </Limit>
 	
     SQLNamedQuery get-user-by-name FREEFORM "CALL wp_proftpd_get_ftp_user_by_username('%U','ftp')"
-</VirtualHost>
+</VirtualHost>`
